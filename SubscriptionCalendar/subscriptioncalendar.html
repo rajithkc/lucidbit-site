@@ -1,14 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8">
-<script>
-// Choose the hero badge before the page renders; unknown devices retain both.
-(function () {
-  var ua = navigator.userAgent || '';
-  var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
-  document.documentElement.dataset.storePlatform = ios ? 'ios' : /Macintosh|Mac OS X/i.test(ua) ? 'macos' : 'both';
-})();
-</script><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
 <title>Subscription Calendar — All your subscriptions. One clear view. | LucidBit</title>
 <meta name="description" content="A thoughtful subscription tracker for iPhone and Mac. See renewals in a visual calendar, track spending, and stay ahead with reminders and widgets.">
 <meta name="theme-color" content="#70B042">
@@ -16,7 +9,7 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="LucidBit"><meta property="og:title" content="Subscription Calendar — All your subscriptions. One clear view."><meta property="og:description" content="Your subscriptions, upcoming renewals, and recurring spending. One clear calendar."><meta property="og:image" content="https://lucidbit.app/SubscriptionCalendar/assets/app-icon.png"><meta property="og:url" content="https://lucidbit.app/SubscriptionCalendar/subscriptioncalendar.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/app-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="subscriptioncalendar.css?v=16">
+<link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="subscriptioncalendar.css?v=18">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Subscription Calendar","operatingSystem":"iOS 18 or later; macOS 15 or later","applicationCategory":"FinanceApplication","description":"A visual subscription tracker with renewal reminders, spending insights, widgets, currency conversion, and optional iCloud sync.","publisher":{"@type":"Organization","name":"LucidBit","url":"https://lucidbit.app/"},"@id":"https://lucidbit.app/SubscriptionCalendar/subscriptioncalendar.html#app","url":"https://lucidbit.app/SubscriptionCalendar/subscriptioncalendar.html","image":"https://lucidbit.app/SubscriptionCalendar/assets/app-icon.png","sameAs":["https://apps.apple.com/app/id6806599466"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://apps.apple.com/app/id6806599466","description":"Free download with optional one-time Pro upgrades; iOS and macOS upgrades are sold separately."}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does it cancel subscriptions for me?","acceptedAnswer":{"@type":"Answer","text":"No. Subscription Calendar tracks plans and important dates. Cancellations still happen with the service provider or through the App Store."}},{"@type":"Question","name":"Can I track subscriptions in different currencies?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each subscription keeps its billing currency, while summaries use your chosen main currency."}},{"@type":"Question","name":"How does importing work?","acceptedAnswer":{"@type":"Answer","text":"Choose App Store subscription screenshots or a supported file, review the detected details, and choose what to save. Essential includes one completed import; Pro unlocks unlimited imports."}},{"@type":"Question","name":"Does it work on both iPhone and Mac?","acceptedAnswer":{"@type":"Answer","text":"Yes. Subscription Calendar supports iOS 18 and later and macOS 15 and later. Each platform is sold separately. Pro includes optional iCloud sync between them."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://lucidbit.app/"},{"@type":"ListItem","position":2,"name":"Subscription Calendar","item":"https://lucidbit.app/SubscriptionCalendar/subscriptioncalendar.html"}]}</script>
@@ -109,7 +102,7 @@
 <p class="detail-tagline sc-tagline">All your subscriptions. One clear view.</p>
 <p class="detail-desc sc-description">Your subscriptions, upcoming renewals, and recurring spending in one clear calendar. Stay ahead with reminders, insights, and widgets on iPhone and Mac.</p>
 <div class="sc-cta-row">
-<a class="mas-badge-link" data-platform="ios" href="https://apps.apple.com/app/id6806599466?platform=iphone" data-store-url="https://apps.apple.com/app/id6806599466?platform=iphone" aria-label="Download on the iOS App Store"><svg class="mas-badge-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 52" role="img">
+<a class="mas-badge-link" href="https://apps.apple.com/app/id6806599466" data-store-url="https://apps.apple.com/app/id6806599466" aria-label="Download on the App Store"><svg class="mas-badge-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 52" role="img">
           <rect width="172" height="52" rx="9" fill="#000"/>
           <g class="mas-badge-content" transform="translate(10, 0)">
           <g transform="translate(12, 4) scale(1.75)">
@@ -119,19 +112,8 @@
           <text x="54" y="39" fill="white" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17.5" font-weight="600" letter-spacing="-0.3">App Store</text>
                   </g>
         </svg></a>
-<a class="mas-badge-link" data-platform="macos" href="https://apps.apple.com/app/id6806599466?platform=mac" data-store-url="https://apps.apple.com/app/id6806599466?platform=mac" aria-label="Download on the Mac App Store"><svg class="mas-badge-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 52" role="img">
-          <rect width="188" height="52" rx="9" fill="#000"/>
-          <g class="mas-badge-content" transform="translate(-2, 0)">
-          <g transform="translate(12, 4) scale(1.75)">
-            <path fill="white" d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-          </g>
-          <text x="54" y="21" fill="white" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="400" letter-spacing="0.4">Download on the</text>
-          <text x="54" y="39" fill="white" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17.5" font-weight="600" letter-spacing="-0.3">Mac App Store</text>
-                  </g>
-        </svg></a>
 <a class="btn btn-ghost" href="changelog.html">Changelog</a>
 </div>
-<p class="sc-other-platform"><a class="sc-also-ios" href="#price-ios">Also available for iPhone</a><a class="sc-also-macos" href="#price-macos">Also available for Mac</a></p>
 <p class="sc-meta">Essential: 5 active subscriptions and one completed import <span>·</span> Separate one-time Pro purchases for iPhone and Mac</p>
 </section>
 <section class="sc-ios" id="ios" aria-labelledby="sc-ios-title">
@@ -183,10 +165,6 @@
 <li><svg class="app-check" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.5 10.5l3 3 6-6.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>iCloud sync</li>
 <li><svg class="app-check" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.5 10.5l3 3 6-6.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Worth Knowing insights</li>
 <li><svg class="app-check" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.5 10.5l3 3 6-6.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>New features and updates</li></ul>
-      <div class="app-price-actions">
-        <a class="app-price-cta-mas" href="https://apps.apple.com/app/id6806599466?platform=iphone" data-store-url="https://apps.apple.com/app/id6806599466?platform=iphone" aria-label="Download on the App Store"><svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zM256.4 74.3c30.5-36.2 27.7-69.2 26.8-81C255.9 2 224.4 21.3 205.6 44.9c-20.7 25-32.9 55.9-30.3 87.6 29.7 2.3 56.8-13 81.1-58.2z"/></svg>App Store</a>
-      </div>
-      <p class="app-price-trust">USD prices. Local pricing varies. iOS and Mac upgrades are sold separately.</p>
     </div>
 <div class="app-price-card" id="price-macos">
       <span class="app-price-eyebrow">macOS · One-time purchase</span>
@@ -197,11 +175,8 @@
 <li><svg class="app-check" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.5 10.5l3 3 6-6.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>iCloud sync</li>
 <li><svg class="app-check" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.5 10.5l3 3 6-6.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Worth Knowing insights</li>
 <li><svg class="app-check" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.5 10.5l3 3 6-6.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>New features and updates</li></ul>
-      <div class="app-price-actions">
-        <a class="app-price-cta-mas" href="https://apps.apple.com/app/id6806599466?platform=mac" data-store-url="https://apps.apple.com/app/id6806599466?platform=mac" aria-label="Mac Download on the App Store"><svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zM256.4 74.3c30.5-36.2 27.7-69.2 26.8-81C255.9 2 224.4 21.3 205.6 44.9c-20.7 25-32.9 55.9-30.3 87.6 29.7 2.3 56.8-13 81.1-58.2z"/></svg>Mac App Store</a>
-      </div>
-      <p class="app-price-trust">USD prices. Local pricing varies. iOS and Mac upgrades are sold separately.</p>
     </div></div>
+      <p class="app-price-trust">USD prices. Local pricing varies. iOS and Mac upgrades are sold separately.</p>
 </section><section class="app-faq-section" id="faq" aria-label="Subscription Calendar FAQ"><div class="container"><h2 class="app-faq-title">FAQ</h2><div class="app-faq-list">
 <details><summary>Does it cancel subscriptions for me?</summary><p>No. Subscription Calendar tracks your plans and reminds you of important dates. You still cancel with the service provider or through the App Store. Recording a cancellation in the app does not cancel the service itself.</p></details>
 <details><summary>Can I track subscriptions in different currencies?</summary><p>Yes. Each subscription keeps its billing currency, while summaries and equivalent amounts use your chosen main currency.</p></details>

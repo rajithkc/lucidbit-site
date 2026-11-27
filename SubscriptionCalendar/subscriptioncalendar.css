@@ -32,15 +32,3 @@
 .sc-hero .btn-buy{background:var(--sc-accent);color:#fff;box-shadow:0 4px 24px var(--sc-accent-glow)}
 
 .sc-hero .btn-buy:hover{box-shadow:0 8px 32px var(--sc-accent-glow)}
-
-/* Device-specific hero badge; both platform pricing cards remain available. */
-html[data-store-platform="ios"] .sc-cta-row [data-platform="macos"],
-html[data-store-platform="macos"] .sc-cta-row [data-platform="ios"]{display:none}
-.sc-other-platform{display:none;margin:-6px 0 20px;font-size:.82rem;color:var(--text-3)}
-.sc-other-platform a{color:var(--text-2);text-decoration:underline;text-underline-offset:3px}
-.sc-other-platform a:hover{color:var(--page-accent)}
-.sc-other-platform a{display:none}
-html[data-store-platform="ios"] .sc-other-platform,
-html[data-store-platform="macos"] .sc-other-platform{display:block}
-html[data-store-platform="ios"] .sc-also-macos,
-html[data-store-platform="macos"] .sc-also-ios{display:inline}
